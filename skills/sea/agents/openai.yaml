@@ -1,4 +1,0 @@
-interface:
-  display_name: "SEA - Secure Anything"
-  short_description: "Harden software and verify known security fixes"
-  default_prompt: "Use $sea to apply the requested security control and verify it with synthetic tests."
